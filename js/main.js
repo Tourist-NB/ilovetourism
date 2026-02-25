@@ -16,9 +16,8 @@ const places = [
     galleryEmojis: ["🌄", "🚂", "🍵", "⛰️", "🌸", "🎍"],
     tags: ["Mountains", "Tea Gardens", "Toy Train"],
     bestTime: "Mar – May, Sep – Nov",
-    altitude: "2,042 m",
-    distance: "88 km from Siliguri",
     image: "images/Darjeeling.jpg",
+    likes: 124,
     permit: "Not Required",
     overview: "Darjeeling, often called the 'Queen of Hills', is one of the most iconic hill stations in India. Nestled in the foothills of the Himalayas in West Bengal, this charming town is world-renowned for its distinctive tea — the champagne of teas. With panoramic views of the majestic Kanchenjunga, the third-highest peak in the world, Darjeeling offers a visual spectacle that is truly breathtaking.",
     overview2: "The town's colonial-era architecture, vibrant Tibetan Buddhist monasteries, the famous Darjeeling Himalayan Railway (a UNESCO World Heritage Site), and its warm, hospitable people make it an unforgettable destination for travellers seeking natural beauty, culture, and tranquillity.",
@@ -52,6 +51,7 @@ const places = [
     bestTime: "Mar – May, Oct – Dec",
     altitude: "1,650 m",
     distance: "114 km from Siliguri",
+    likes: 0,
     permit: "ILP Required",
     overview: "Gangtok, the capital of Sikkim, is a vibrant hill city that seamlessly blends modernity with ancient traditions. Perched at an altitude of 1,650 metres in the Eastern Himalayas, the city offers stunning views of the Kanchenjunga range and is the gateway to some of the most pristine parts of Sikkim.",
     overview2: "The MG Marg — an immaculate, vehicle-free promenade — is the city's beating heart, lined with cafes, shops and eateries. Gangtok's monasteries, Tibetan culture, cable car rides, and proximity to adventure destinations like Tsomgo Lake and Nathula Pass make it a complete travel experience.",
@@ -85,6 +85,7 @@ const places = [
     bestTime: "Oct – Apr",
     altitude: "2,150 m",
     distance: "130 km from Gangtok",
+    likes: 0,
     permit: "ILP Required",
     overview: "Pelling is a small town in West Sikkim that has emerged as one of the most popular tourist destinations, primarily due to its stunning, unobstructed view of the Kanchenjunga massif. On clear days, the panorama of snow-clad peaks stretching from horizon to horizon is one of India's most arresting sights.",
     overview2: "The recently constructed Skywalk (glass bridge), ancient Pemayangtse Monastery, the sacred Khecheopalri Lake, and the majestic Singshore Bridge — the highest bridge in Sikkim — make Pelling a destination of extraordinary beauty and spiritual significance.",
@@ -118,6 +119,7 @@ const places = [
     bestTime: "Mar – Jun, Sep – Dec",
     altitude: "1,250 m",
     distance: "75 km from Siliguri",
+    likes: 0,
     permit: "Not Required",
     overview: "Kalimpong is a charming hill town in West Bengal's Darjeeling district, known for its colourful nurseries, colonial architecture, and multi-cultural heritage. Less crowded than Darjeeling, it offers a more relaxed, authentic experience of Himalayan life.",
     overview2: "The town is famous for its flower nurseries (particularly orchids and birds of paradise), Tibetan handicrafts, heritage churches, and the stunning backdrop of the Teesta River valley. Morgan House, the Scottish church, and ancient gompa monasteries reflect Kalimpong's rich and diverse cultural history.",
@@ -151,6 +153,7 @@ const places = [
     bestTime: "Nov – May",
     altitude: "35–200 m",
     distance: "75 km from Siliguri",
+    likes: 0,
     permit: "Not Required",
     overview: "Dooars (meaning 'doors' in the local language) is a vast stretch of forest and grassland at the foothills of the Eastern Himalayas in North Bengal, acting as the gateway to Bhutan. It encompasses India's some of the most biologically diverse ecosystems, harbouring the Gorumara, Buxa Tiger Reserve, Jaldapara, and Chapramari wildlife sanctuaries.",
     overview2: "The region is home to Indian one-horned rhinoceros, elephants, leopards, bison, wild buffalos, and an extraordinary collection of bird species. Lush tea gardens, gushing rivers, and elephant rides through the jungle make Dooars an exceptional eco-tourism destination.",
@@ -184,6 +187,7 @@ const places = [
     bestTime: "Jan – Jun",
     altitude: "2,750–4,500 m",
     distance: "120 km from Gangtok",
+    likes: 0,
     permit: "ILP + RAP Required",
     overview: "Lachung is a picturesque village in North Sikkim, perched at 2,750 metres on the banks of the Lachung River. The village and its surroundings are marked by dramatic gorges, cascading waterfalls (including the famous Bhim Nala falls), apple orchards, and traditional homes.",
     overview2: "From Lachung, the famous Yumthang Valley (Valley of Flowers) and Zero Point — the last road accessible point before the Tibetan border — are a short drive away. During spring (April–June), Yumthang is carpeted with primulas, irises, and rhododendrons in a breathtaking explosion of colour.",
@@ -217,6 +221,7 @@ const places = [
     bestTime: "Oct – Dec, Mar – May",
     altitude: "2,700–4,200 m",
     distance: "95 km from Gangtok",
+    likes: 0,
     permit: "ILP + Special Permit",
     overview: "The Zuluk Silk Route in East Sikkim is one of India's most dramatic and off-beat travel experiences. This ancient trade route, once used by Tibetan merchants and the British Army, meanders through 32 breathtaking hairpin bends offering some of the most spectacular mountain vistas in all of Sikkim.",
     overview2: "The journey passes through towering mountain passes including Nathang Valley, Kupup Lake, and Jelep La, with majestic views of Mount Kanchenjunga and Mount Chomolhari (in Bhutan). The combination of remoteness, raw Himalayan grandeur, and historical significance makes Zuluk uniquely unforgettable.",
@@ -250,6 +255,7 @@ const places = [
     bestTime: "Mar – Jun, Oct – Dec",
     altitude: "1,700 m",
     distance: "52 km from Siliguri",
+    likes: 0,
     permit: "Not Required",
     overview: "Mirik is a serene hill station in the Darjeeling district of West Bengal, built around a picturesque lake called Sumendu. Surrounded by pine forests, orange orchards, cardamom bushes, and tea gardens, Mirik offers a quieter and more peaceful alternative to the bustle of Darjeeling.",
     overview2: "The Sumendu Lake with its charming arched footbridge is the centrepiece of Mirik, ideal for boating and scenic walks. The nearby Thurbo and Castleton tea estates add a lush green backdrop, while the distant views of Kanchenjunga make Mirik a deeply satisfying mountain escape.",
@@ -301,13 +307,16 @@ function buildPlaceCards() {
     card.className = 'place-card fade-up';
     card.dataset.category = place.category;
     card.innerHTML = `
-      <div class="card-image-wrap">
+      <div class="card-image-wrap" onclick="openDescriptionPopup('${place.id}')">
         ${place.image
         ? `<img src="${place.image}" alt="${place.name}">`
         : `<div class="card-img-placeholder" style="background:${place.gradient};">${place.emoji}</div>`
       }
         <span class="card-badge">${place.badge}</span>
-        <button class="card-fav" onclick="toggleFav(this, event)" title="Save to favourites">🤍</button>
+        <button class="card-fav" onclick="toggleLike('${place.id}', this, event)" title="Like this place">
+          <span class="heart-icon">🤍</span>
+          <span class="like-count">${place.likes}</span>
+        </button>
       </div>
       <div class="card-body">
         <div class="card-location">📍 ${place.region}</div>
@@ -473,12 +482,26 @@ function initFilters() {
 }
 
 // =====================================================
-//  FAVOURITES
+//  LIKES & FAVOURITES
 // =====================================================
-function toggleFav(btn, e) {
+function toggleLike(id, btn, e) {
   e.stopPropagation();
-  btn.classList.toggle('active');
-  btn.textContent = btn.classList.contains('active') ? '❤️' : '🤍';
+  const place = places.find(p => p.id === id);
+  if (!place) return;
+
+  const heart = btn.querySelector('.heart-icon');
+  const count = btn.querySelector('.like-count');
+
+  if (btn.classList.contains('active')) {
+    place.likes--;
+    btn.classList.remove('active');
+    heart.textContent = '🤍';
+  } else {
+    place.likes++;
+    btn.classList.add('active');
+    heart.textContent = '❤️';
+  }
+  count.textContent = place.likes;
 }
 
 // =====================================================
@@ -559,6 +582,38 @@ function initLightbox() {
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeLightbox(); });
 }
 
+function openDescriptionPopup(id) {
+  const place = places.find(p => p.id === id);
+  if (!place) return;
+
+  const lb = document.getElementById('lightbox');
+  const content = document.getElementById('lightboxContent');
+  const caption = document.getElementById('lightboxCaption');
+
+  content.innerHTML = `
+    <div class="lb-popup-grid">
+      <div class="lb-popup-img">
+        ${place.image
+      ? `<img src="${place.image}" alt="${place.name}">`
+      : `<div class="lb-emoji-placeholder" style="background:${place.gradient}">${place.emoji}</div>`
+    }
+      </div>
+      <div class="lb-popup-info">
+        <h2 class="lb-popup-title">${place.name}</h2>
+        <div class="lb-popup-location">📍 ${place.region}</div>
+        <div class="lb-popup-desc">
+          <p>${place.overview}</p>
+          <p>${place.overview2}</p>
+        </div>
+        <button class="lb-popup-btn" onclick="openPlace('${place.id}'); closeLightbox();">View Full Details</button>
+      </div>
+    </div>
+  `;
+  caption.textContent = ''; // Clear simple caption
+  lb.classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+
 function openLightbox(el, emoji, placeName) {
   const lb = document.getElementById('lightbox');
   const lbImg = document.getElementById('lightboxContent');
@@ -566,12 +621,14 @@ function openLightbox(el, emoji, placeName) {
   const bg = window.getComputedStyle(el).background;
 
   // Show emoji in a styled div
-  lbImg.style.cssText = `
-    width:400px;height:300px;background:${el.style.background || bg};
-    display:flex;align-items:center;justify-content:center;
-    font-size:8rem;border-radius:16px;
+  lbImg.style.cssText = ''; // Reset grid styles
+  lbImg.innerHTML = `
+    <div style="width:400px;height:300px;background:${el.style.background || bg};
+      display:flex;align-items:center;justify-content:center;
+      font-size:8rem;border-radius:16px;">
+      ${emoji}
+    </div>
   `;
-  lbImg.textContent = emoji;
   lbCaption.textContent = `${placeName} — Photo Gallery`;
   lb.classList.add('open');
   document.body.style.overflow = 'hidden';
