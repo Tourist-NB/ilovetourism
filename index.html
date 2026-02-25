@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>I LOVE TOURISM — North Bengal & Sikkim Travel Guide</title>
+  <meta name="description" content="Explore the breathtaking beauty of North Bengal and Sikkim. Discover tea gardens of Darjeeling, monasteries of Gangtok, and the ancient Silk Route.">
+  
+  <!-- CSS Links -->
+  <link rel="stylesheet" href="css/style.css">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="images/hero.png">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-logo" onclick="goHome()" style="cursor: pointer;">
+      <div class="logo-icon">🏔️</div>
+      <span>I LOVE TOURISM</span>
+    </div>
+    <div class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#explore">Explore</a>
+      <a href="#featured">Featured</a>
+      <a href="#tips">Tips</a>
+      <a href="#" class="nav-cta">Plan My Trip</a>
+    </div>
+    <div class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+
+  <!-- HOME PAGE CONTAINER -->
+  <div id="homePage">
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-bg"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span>✨</span> Discover the Eastern Himalayas
+        </div>
+        <h1 class="hero-title">Beyond the <span class="highlight">Clouds</span></h1>
+        <p class="hero-subtitle">Experience the mystical charm of Sikkim and the lush green valleys of North Bengal. Your journey through the Roof of India begins here.</p>
+        <div class="hero-buttons">
+          <a href="#explore" class="btn-primary">Explore Places</a>
+          <a href="#featured" class="btn-outline">View Featured</a>
+        </div>
+      </div>
+      <div class="hero-scroll">
+        <span>Scroll Down</span>
+        <span class="arrow">↓</span>
+      </div>
+    </section>
+
+    <!-- Stats Strip -->
+    <div class="stats-strip">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <div class="stat-number" data-count="50" data-suffix="+">0</div>
+          <div class="stat-label">Destinations</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-count="12" data-suffix="k">0</div>
+          <div class="stat-label">Happy Travelers</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-count="4500" data-suffix="m">0</div>
+          <div class="stat-label">Max Altitude</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-count="200" data-suffix="+">0</div>
+          <div class="stat-label">Species of Flora</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Explore Section -->
+    <section class="section places-section" id="explore">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Destinations Library</span>
+          <h2 class="section-title">Where do you want to go?</h2>
+          <p class="section-desc">From snow-capped peaks to lush tea estates, pick your next adventure in our curated library of places.</p>
+        </div>
+
+        <!-- Filter Tabs -->
+        <div class="filter-tabs">
+          <button class="filter-btn active" data-filter="all">All Regions</button>
+          <button class="filter-btn" data-filter="north-bengal">North Bengal</button>
+          <button class="filter-btn" data-filter="sikkim">Sikkim</button>
+        </div>
+
+        <!-- Grid -->
+        <div class="places-grid" id="placesGrid">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Banner -->
+    <section class="featured-banner" id="featured">
+      <div class="featured-inner">
+        <div class="featured-text fade-up">
+          <span class="featured-label">Curated Selection</span>
+          <h2 class="featured-title">Top Rated <br> Himalayan Escapes</h2>
+          <p class="featured-desc">We've handpicked these destinations based on traveler reviews, accessibility, and sheer natural beauty. These are the "must-see" spots for any first-time visitor in the region.</p>
+          <div class="hero-buttons" style="justify-content: flex-start;">
+            <a href="#" class="btn-primary">View Full Guide</a>
+          </div>
+        </div>
+        <div class="featured-cards fade-up" id="featuredMiniCards">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Travel Tips -->
+    <section class="section tips-section" id="tips">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Essential Info</span>
+          <h2 class="section-title">Travel Smarter</h2>
+          <p class="section-desc">Practical advice for your journey through North Bengal and the Sikkim hills.</p>
+        </div>
+        <div class="tips-grid">
+          <div class="tip-card fade-up">
+            <div class="tip-icon">🪪</div>
+            <h3 class="tip-title">Permits</h3>
+            <p class="tip-text">Inner Line Permits (ILP) are required for Sikkim. Carry multiple passport photos and ID copies.</p>
+          </div>
+          <div class="tip-card fade-up">
+            <div class="tip-icon">🧥</div>
+            <h3 class="tip-title">Clothing</h3>
+            <p class="tip-text">Dress in layers. High altitude weather changes rapidly even in late spring or autumn.</p>
+          </div>
+          <div class="tip-card fade-up">
+            <div class="tip-icon">💊</div>
+            <h3 class="tip-title">Health</h3>
+            <p class="tip-text">Acclimatise slowly to avoid altitude sickness above 3,000m. Keep hydration a priority.</p>
+          </div>
+          <div class="tip-card fade-up">
+            <div class="tip-icon">🚙</div>
+            <h3 class="tip-title">Commute</h3>
+            <p class="tip-text">Shared cabs or private SUVs are the main transport. Book early for peak seasons.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter section">
+      <div class="newsletter-box">
+        <h2 class="newsletter-title">Get Travel Updates</h2>
+        <p class="newsletter-text">Subscribe to our newsletter for the latest travel advisories and hidden gem alerts.</p>
+        <form class="newsletter-form" onsubmit="subscribeNewsletter(event)">
+          <input type="email" placeholder="Enter your email" class="newsletter-input" required id="newsletterEmail">
+          <button type="submit" class="newsletter-submit" id="newsletterBtn">Subscribe</button>
+        </form>
+      </div>
+    </section>
+  </div>
+
+  <!-- INDIVIDUAL PLACE PAGE CONTAINER (Hidden by default) -->
+  <div id="placePage" class="place-page">
+    <!-- Populated by JS -->
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <div class="footer-logo-ic">🏔️</div>
+          <span class="footer-logo-text">I LOVE TOURISM</span>
+        </div>
+        <p class="footer-tagline">Promoting sustainable and immersive tourism in the Eastern Himalayas for over a decade.</p>
+        <div class="footer-socials">
+          <div class="social-btn">📱</div>
+          <div class="social-btn">📷</div>
+          <div class="social-btn">🐦</div>
+          <div class="social-btn">📺</div>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-col-title">Destination</h4>
+        <div class="footer-links">
+          <a href="#" onclick="openPlace('darjeeling')">Darjeeling</a>
+          <a href="#" onclick="openPlace('gangtok')">Gangtok</a>
+          <a href="#" onclick="openPlace('pelling')">Pelling</a>
+          <a href="#" onclick="openPlace('dooars')">Dooars</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-col-title">Resources</h4>
+        <div class="footer-links">
+          <a href="#">Travel Blog</a>
+          <a href="#">Permit Guide</a>
+          <a href="#">Photo Gallery</a>
+          <a href="#">Road Status</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-col-title">Company</h4>
+        <div class="footer-links">
+          <a href="#">About Us</a>
+          <a href="#">Contact</a>
+          <a href="#">Policies</a>
+          <a href="#">Partners</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="copyright">&copy; 2026 I LOVE TOURISM. All rights reserved.</div>
+      <div class="credits">Designed with ❤️ for North Bengal & Sikkim</div>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose">&times;</button>
+    <div class="lightbox-inner">
+      <div id="lightboxContent" class="lightbox-img"></div>
+      <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+  </div>
+
+  <!-- JS Links -->
+  <script src="js/main.js"></script>
+</body>
+</html>
