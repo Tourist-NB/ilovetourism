@@ -12,12 +12,13 @@ const places = [
     badge: "Queen of Hills",
     emoji: "🏔️",
     gradient: "linear-gradient(135deg, #1a5276, #2e86c1)",
-    galleryColors: ["#1a5276","#2e86c1","#85c1e9","#2874a6","#d6eaf8","#1b4f72"],
-    galleryEmojis: ["🌄","🚂","🍵","⛰️","🌸","🎍"],
+    galleryColors: ["#1a5276", "#2e86c1", "#85c1e9", "#2874a6", "#d6eaf8", "#1b4f72"],
+    galleryEmojis: ["🌄", "🚂", "🍵", "⛰️", "🌸", "🎍"],
     tags: ["Mountains", "Tea Gardens", "Toy Train"],
     bestTime: "Mar – May, Sep – Nov",
     altitude: "2,042 m",
     distance: "88 km from Siliguri",
+    image: "images/Darjeeling.jpg",
     permit: "Not Required",
     overview: "Darjeeling, often called the 'Queen of Hills', is one of the most iconic hill stations in India. Nestled in the foothills of the Himalayas in West Bengal, this charming town is world-renowned for its distinctive tea — the champagne of teas. With panoramic views of the majestic Kanchenjunga, the third-highest peak in the world, Darjeeling offers a visual spectacle that is truly breathtaking.",
     overview2: "The town's colonial-era architecture, vibrant Tibetan Buddhist monasteries, the famous Darjeeling Himalayan Railway (a UNESCO World Heritage Site), and its warm, hospitable people make it an unforgettable destination for travellers seeking natural beauty, culture, and tranquillity.",
@@ -45,8 +46,8 @@ const places = [
     badge: "Capital of Sikkim",
     emoji: "🏯",
     gradient: "linear-gradient(135deg, #1e8449, #27ae60)",
-    galleryColors: ["#1e8449","#27ae60","#82e0aa","#1d8348","#d5f5e3","#0b5345"],
-    galleryEmojis: ["🏯","🙏","🌿","🚡","🏔️","🎪"],
+    galleryColors: ["#1e8449", "#27ae60", "#82e0aa", "#1d8348", "#d5f5e3", "#0b5345"],
+    galleryEmojis: ["🏯", "🙏", "🌿", "🚡", "🏔️", "🎪"],
     tags: ["Culture", "Monasteries", "Cable Car"],
     bestTime: "Mar – May, Oct – Dec",
     altitude: "1,650 m",
@@ -78,8 +79,8 @@ const places = [
     badge: "Kanchenjunga Views",
     emoji: "🌨️",
     gradient: "linear-gradient(135deg, #6c3483, #9b59b6)",
-    galleryColors: ["#6c3483","#9b59b6","#d7bde2","#76448a","#f5eef8","#4a235a"],
-    galleryEmojis: ["🌨️","🏔️","🛕","🌁","🌿","🕊️"],
+    galleryColors: ["#6c3483", "#9b59b6", "#d7bde2", "#76448a", "#f5eef8", "#4a235a"],
+    galleryEmojis: ["🌨️", "🏔️", "🛕", "🌁", "🌿", "🕊️"],
     tags: ["Scenic Views", "Monasteries", "Trekking"],
     bestTime: "Oct – Apr",
     altitude: "2,150 m",
@@ -111,8 +112,8 @@ const places = [
     badge: "Flower Capital",
     emoji: "🌺",
     gradient: "linear-gradient(135deg, #b7950b, #f1c40f)",
-    galleryColors: ["#b7950b","#f1c40f","#f9e79f","#9a7d0a","#fef9e7","#7d6608"],
-    galleryEmojis: ["🌺","⛪","🏔️","🌸","🍊","🕌"],
+    galleryColors: ["#b7950b", "#f1c40f", "#f9e79f", "#9a7d0a", "#fef9e7", "#7d6608"],
+    galleryEmojis: ["🌺", "⛪", "🏔️", "🌸", "🍊", "🕌"],
     tags: ["Floriculture", "Colonial Heritage", "Monasteries"],
     bestTime: "Mar – Jun, Sep – Dec",
     altitude: "1,250 m",
@@ -144,8 +145,8 @@ const places = [
     badge: "Gateway of Bhutan",
     emoji: "🌿",
     gradient: "linear-gradient(135deg, #1a5276, #0e6251)",
-    galleryColors: ["#1a5276","#0e6251","#76d7c4","#1f618d","#d1f2eb","#0b5345"],
-    galleryEmojis: ["🐘","🌿","🐆","🦚","🌳","🦅"],
+    galleryColors: ["#1a5276", "#0e6251", "#76d7c4", "#1f618d", "#d1f2eb", "#0b5345"],
+    galleryEmojis: ["🐘", "🌿", "🐆", "🦚", "🌳", "🦅"],
     tags: ["Wildlife", "Jungle Safari", "National Parks"],
     bestTime: "Nov – May",
     altitude: "35–200 m",
@@ -177,8 +178,8 @@ const places = [
     badge: "Valley of Flowers",
     emoji: "🌼",
     gradient: "linear-gradient(135deg, #922b21, #e74c3c)",
-    galleryColors: ["#922b21","#e74c3c","#f1948a","#a93226","#fadbd8","#7b241c"],
-    galleryEmojis: ["🌼","🏔️","❄️","🌸","🌊","🦌"],
+    galleryColors: ["#922b21", "#e74c3c", "#f1948a", "#a93226", "#fadbd8", "#7b241c"],
+    galleryEmojis: ["🌼", "🏔️", "❄️", "🌸", "🌊", "🦌"],
     tags: ["Valley of Flowers", "Snow", "Adventure"],
     bestTime: "Jan – Jun",
     altitude: "2,750–4,500 m",
@@ -210,8 +211,8 @@ const places = [
     badge: "Ancient Silk Route",
     emoji: "🛤️",
     gradient: "linear-gradient(135deg, #4a235a, #7d3c98)",
-    galleryColors: ["#4a235a","#7d3c98","#c39bd3","#5b2c6f","#e8daef","#3b0a45"],
-    galleryEmojis: ["🛤️","🌄","⛰️","🏕️","🌌","🦅"],
+    galleryColors: ["#4a235a", "#7d3c98", "#c39bd3", "#5b2c6f", "#e8daef", "#3b0a45"],
+    galleryEmojis: ["🛤️", "🌄", "⛰️", "🏕️", "🌌", "🦅"],
     tags: ["Silk Route", "Himalaya Passes", "Adventure"],
     bestTime: "Oct – Dec, Mar – May",
     altitude: "2,700–4,200 m",
@@ -243,8 +244,8 @@ const places = [
     badge: "Lakeside Retreat",
     emoji: "🏞️",
     gradient: "linear-gradient(135deg, #1a5276, #2980b9)",
-    galleryColors: ["#1a5276","#2980b9","#7fb3d3","#1f618d","#d6eaf8","#154360"],
-    galleryEmojis: ["🏞️","🚣","🌲","🍵","🌸","🏔️"],
+    galleryColors: ["#1a5276", "#2980b9", "#7fb3d3", "#1f618d", "#d6eaf8", "#154360"],
+    galleryEmojis: ["🏞️", "🚣", "🌲", "🍵", "🌸", "🏔️"],
     tags: ["Lake", "Tea Gardens", "Peaceful"],
     bestTime: "Mar – Jun, Oct – Dec",
     altitude: "1,700 m",
@@ -301,7 +302,10 @@ function buildPlaceCards() {
     card.dataset.category = place.category;
     card.innerHTML = `
       <div class="card-image-wrap">
-        <div class="card-img-placeholder" style="background:${place.gradient};">${place.emoji}</div>
+        ${place.image
+        ? `<img src="${place.image}" alt="${place.name}">`
+        : `<div class="card-img-placeholder" style="background:${place.gradient};">${place.emoji}</div>`
+      }
         <span class="card-badge">${place.badge}</span>
         <button class="card-fav" onclick="toggleFav(this, event)" title="Save to favourites">🤍</button>
       </div>
@@ -334,7 +338,10 @@ function buildFeaturedMiniCards() {
   const featured = places.slice(0, 4);
   container.innerHTML = featured.map(p => `
     <div class="featured-mini-card" onclick="openPlace('${p.id}')">
-      <div class="mini-icon">${p.emoji}</div>
+      ${p.image
+      ? `<div class="mini-icon" style="padding:0;overflow:hidden;"><img src="${p.image}" style="width:100%;height:100%;object-fit:cover;"></div>`
+      : `<div class="mini-icon">${p.emoji}</div>`
+    }
       <div>
         <div class="mini-name">${p.name}</div>
         <div class="mini-region">📍 ${p.region}</div>
@@ -364,7 +371,7 @@ function openPlace(id, e) {
 
   placePage.innerHTML = `
     <section class="place-hero">
-      <div class="place-hero-bg" style="background:${place.gradient};"></div>
+      <div class="place-hero-bg" style="${place.image ? `background: url('${place.image}') center center / cover no-repeat;` : `background:${place.gradient};`}"></div>
       <div class="place-hero-overlay"></div>
       <div class="place-hero-content">
         <button class="back-btn" onclick="goHome()">← Back to All Places</button>
